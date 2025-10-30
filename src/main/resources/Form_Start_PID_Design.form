@@ -1,0 +1,100 @@
+{
+  "components": [
+    {
+      "label": "Project Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1yrhesk",
+        "columns": null
+      },
+      "id": "Field_10w1wql",
+      "key": "projectName",
+      "defaultValue": "FPSO"
+    },
+    {
+      "label": "Project Number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1clitrl",
+        "columns": null
+      },
+      "id": "Field_02307zg",
+      "key": "projectNumber",
+      "defaultValue": "SO17113"
+    },
+    {
+      "label": "Module Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0nc6now",
+        "columns": null
+      },
+      "id": "Field_00rs6t6",
+      "key": "moduleName",
+      "defaultValue": "TS002"
+    },
+    {
+      "label": "System Name",
+      "values": [
+        {
+          "label": "OIL SEPARATION AND STABILIZATION",
+          "value": "OIL SEPARATION AND STABILIZATION"
+        },
+        {
+          "label": "none",
+          "value": "none"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0aadrme",
+        "columns": null
+      },
+      "id": "Field_0pvfrtb",
+      "key": "systemName",
+      "defaultValue": "OIL SEPARATION AND STABILIZATION"
+    },
+    {
+      "label": "System Number",
+      "values": [
+        {
+          "label": "662",
+          "value": "662"
+        },
+        {
+          "label": "686",
+          "value": "686"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1qih7fm",
+        "columns": null
+      },
+      "id": "Field_0rtqrgk",
+      "key": "systemNumber",
+      "defaultValue": "662"
+    },
+    {
+      "label": "PID Number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_10yobrj",
+        "columns": null
+      },
+      "id": "Field_0ofqecs",
+      "key": "pidNumber",
+      "defaultValue": "PEDWPRTS662013"
+    }
+  ],
+  "type": "default",
+  "id": "Form_Start_PID_Design",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.39.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.23.0",
+  "versionTag": "1.0.0",
+  "schemaVersion": 19
+}

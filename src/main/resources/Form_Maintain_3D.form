@@ -1,0 +1,96 @@
+{
+  "components": [
+    {
+      "text": "# Event change data",
+      "type": "text",
+      "layout": {
+        "row": "Row_1qhwzbw",
+        "columns": null
+      },
+      "id": "Field_1av5ubd"
+    },
+    {
+      "label": "P&ID Code",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0v3ivhv",
+        "columns": null
+      },
+      "id": "Field_10g3qmh",
+      "key": "pidNumber",
+      "readonly": true
+    },
+    {
+      "label": "Line",
+      "values": [
+        {
+          "label": "662-LPPL-4080-3\"-AC32-PP",
+          "value": "662-LPPL-4080-3\"-AC32-PP"
+        },
+        {
+          "label": "662-LPPL-2014-42\"-AC31-HC",
+          "value": "662-LPPL-2014-42\"-AC31-HC"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_18ppwvp",
+        "columns": null
+      },
+      "id": "Field_0qv2juk",
+      "key": "lineNumber",
+      "defaultValue": "662-LPPL-4080-3\"-AC32-PP"
+    },
+    {
+      "label": "Isometrics",
+      "type": "select",
+      "layout": {
+        "row": "Row_0e49jv3",
+        "columns": null
+      },
+      "id": "Field_0gk5gyr",
+      "key": "isoNumber",
+      "valuesExpression": "=if lineNumber = \"662-LPPL-4080-3\\\"-AC32-PP\" then [\"TS002-662-LPPL-4080.SHT2\", \"TS002-662-LPPL-4080.SHT1\"] \nelse if lineNumber = \"662-LPPL-2014-42\\\"-AC31-HC\" then [\"TS002-662-LPPL-2014.SHT1\", \"TS002-662-LPPL-2014.SHT7\", \"TS002-662-LPPL-2014.SHT6\", \"TS002-662-LPPL-2014.SHT3\", \"TS002-662-LPPL-2014.SHT5\", \"TS002-662-LPPL-2014.SHT2\",\"TS002-662-LPPL-2014.SHT4\"]\nelse [\"none\"]"
+    },
+    {
+      "label": "Spool Removed",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_09rzqsf",
+        "columns": null
+      },
+      "id": "Field_14ky416",
+      "key": "textfield_y7pze"
+    },
+    {
+      "label": "Spool Changed",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_07cuj1f",
+        "columns": null
+      },
+      "id": "Field_179evgv",
+      "key": "textfield_gabwdu"
+    },
+    {
+      "label": "Part Removed",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1f5dmlu",
+        "columns": null
+      },
+      "id": "Field_08dc0rt",
+      "key": "partRemoved"
+    }
+  ],
+  "type": "default",
+  "id": "Form_Maintain_3D",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.39.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.23.0",
+  "versionTag": "1.0.0",
+  "schemaVersion": 19
+}

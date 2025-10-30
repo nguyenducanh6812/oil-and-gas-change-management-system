@@ -1,0 +1,577 @@
+{
+  "total_affected_isos": 1,
+  "total_affected_spools": 2,
+  "total_affected_parts": 14,
+  "total_impact_count": 17,
+  "severity": "high",
+  "requires_approval": true,
+  "estimated_cost_impact": null,
+  "estimated_schedule_impact_days": null,
+  "affected_lines": [],
+  "affected_isos": [
+    {
+      "id": "TS002-662-LPPL-2014.SHT5",
+      "type": "ISO",
+      "properties": {
+        "id": "TS002-662-LPPL-2014.SHT5",
+        "iso_number": "TS002-662-LPPL-2014",
+        "sheet_number": "SHT5"
+      }
+    }
+  ],
+  "affected_spools": [
+    {
+      "id": "TS002-662-LPPL-2014.SHT5/SP01",
+      "type": "SPOOL",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "id": "TS002-662-LPPL-2014.SHT5/SP01",
+        "label": "TS002-662-LPPL-2014.SHT5/SP01",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO",
+        "spool_number": "TS002-662-LPPL-2014.SHT5/SP01",
+        "latest_status": "Erected"
+      }
+    },
+    {
+      "id": "TS002-662-LPPL-2014.SHT5/SP02",
+      "type": "SPOOL",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "id": "TS002-662-LPPL-2014.SHT5/SP02",
+        "label": "TS002-662-LPPL-2014.SHT5/SP02",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO",
+        "spool_number": "TS002-662-LPPL-2014.SHT5/SP02",
+        "latest_status": "Material Reserved"
+      }
+    }
+  ],
+  "affected_parts": [
+    {
+      "id": "662-VAGL-2003",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "662-VAGL-2003",
+        "id": "662-VAGL-2003",
+        "label": "662-VAGL-2003",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+        "id": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+        "label": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "weight_kg": 637.93,
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "label": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO",
+        "material_type": "ASTM A106 GR B - C01N",
+        "project_number": "SO17113",
+        "part_number": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "size_inch": 42,
+        "length_m": 1.552,
+        "material_code": "PIP/BE/42/1588/C01N/CS"
+      }
+    },
+    {
+      "id": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    },
+    {
+      "id": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+      "type": "Part",
+      "properties": {
+        "project_number": "SO17113",
+        "system_number": 662,
+        "system_name": "OIL SEPARATION AND STABILIZATION",
+        "part_number": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "id": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "label": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+        "module_name": "TS002",
+        "iso_number": "TS002-662-LPPL-2014.SHT5",
+        "project_name": "FPSO"
+      }
+    }
+  ],
+  "impact_hierarchy": [
+    {
+      "entity_id": "TS002-662-LPPL-2014.SHT5",
+      "entity_type": "ISO",
+      "children": [
+        {
+          "entity_id": "TS002-662-LPPL-2014.SHT5/SP01",
+          "entity_type": "SPOOL",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "id": "TS002-662-LPPL-2014.SHT5/SP01",
+            "label": "TS002-662-LPPL-2014.SHT5/SP01",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO",
+            "spool_number": "TS002-662-LPPL-2014.SHT5/SP01",
+            "latest_status": "Erected"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "TS002-662-LPPL-2014.SHT5/SP02",
+          "entity_type": "SPOOL",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "id": "TS002-662-LPPL-2014.SHT5/SP02",
+            "label": "TS002-662-LPPL-2014.SHT5/SP02",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO",
+            "spool_number": "TS002-662-LPPL-2014.SHT5/SP02",
+            "latest_status": "Material Reserved"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "662-VAGL-2003",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "662-VAGL-2003",
+            "id": "662-VAGL-2003",
+            "label": "662-VAGL-2003",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "ATTACHMENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "ATTACHMENT 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "ELBOW 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+            "id": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+            "label": "FBLIND 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B2",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "FLANGE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "FLANGE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "FLANGE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "FLANGE 4 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "OLET 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "PCOMPONENT 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "weight_kg": 637.93,
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "label": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO",
+            "material_type": "ASTM A106 GR B - C01N",
+            "project_number": "SO17113",
+            "part_number": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "TUBE 1 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "size_inch": 42,
+            "length_m": 1.552,
+            "material_code": "PIP/BE/42/1588/C01N/CS"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "TUBE 2 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        },
+        {
+          "entity_id": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+          "entity_type": "Part",
+          "children": [],
+          "properties": {
+            "project_number": "SO17113",
+            "system_number": 662,
+            "system_name": "OIL SEPARATION AND STABILIZATION",
+            "part_number": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "id": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "label": "TUBE 3 of BRANCH /TS002-662-LPPL-2014.SHT5/B1",
+            "module_name": "TS002",
+            "iso_number": "TS002-662-LPPL-2014.SHT5",
+            "project_name": "FPSO"
+          },
+          "impact_count": 1
+        }
+      ],
+      "properties": {
+        "id": "TS002-662-LPPL-2014.SHT5",
+        "iso_number": "TS002-662-LPPL-2014",
+        "sheet_number": "SHT5"
+      },
+      "impact_count": 16
+    }
+  ],
+  "analysis_timestamp": "2025-10-22T02:33:14.005836",
+  "analysis_method": "graph_traversal",
+  "camunda_variables": {
+    "impactSeverity": "high",
+    "requiresApproval": true,
+    "affectedISOCount": 1,
+    "affectedSpoolCount": 2,
+    "affectedPartCount": 14,
+    "totalImpactCount": 17,
+    "outcome": "IMPACT"
+  }
+}
