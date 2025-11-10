@@ -1,14 +1,24 @@
-spring.datasource.url: jdbc:h2:file:./camunda-h2-database
+# Database Configuration - switches between PostgreSQL (default) and H2 based on environment
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/camunda}
+    username: ${DB_USER:camunda}
+    password: ${DB_PASSWORD:camunda}
+    driver-class-name: ${DB_DRIVER:org.postgresql.Driver}
 
-camunda.bpm.admin-user:
-  id: demo
-  password: demo
+camunda:
+  bpm:
+    admin-user:
+      id: demo
+      password: demo
+    database:
+      schema-update: true
 
 server:
-  port: 8089
+  port: ${PORT:8089}
 
 # Impact Analysis API Configuration
 impact:
   analysis:
     api:
-      url: http://localhost:8000
+      url: ${IMPACT_ANALYSIS_URL:http://localhost:8080}

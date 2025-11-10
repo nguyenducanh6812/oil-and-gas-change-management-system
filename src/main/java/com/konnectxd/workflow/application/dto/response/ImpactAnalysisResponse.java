@@ -44,7 +44,7 @@ public class ImpactAnalysisResponse {
     private List<AffectedEntityDto> affectedIsos;
 
     @JsonProperty("affected_spools")
-    private List<AffectedSpoolDto> affectedSpools;
+    private List<AffectedEntityDto> affectedSpools;
 
     @JsonProperty("affected_parts")
     private List<AffectedEntityDto> affectedParts;

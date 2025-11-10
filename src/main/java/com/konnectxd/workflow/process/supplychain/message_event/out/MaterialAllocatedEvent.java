@@ -14,12 +14,9 @@ public class MaterialAllocatedEvent implements JavaDelegate {
     public void execute(DelegateExecution delegateExecution) throws Exception {
         ProcessEngine processEngine = ProcessEngines.getDefaultProcessEngine();
         RuntimeService runtimeService = processEngine.getRuntimeService();
+        String businessKey = delegateExecution.getProcessBusinessKey();
+        runtimeService.correlateMessage("Message_Material_Allocated", businessKey,delegateExecution.getVariables());
         String orderId = (String) delegateExecution.getVariable("orderId");
-        ProcessInstance startedProcessInstance = runtimeService
-                .createMessageCorrelation("Message_Material_Allocated")
-                .processInstanceBusinessKey(delegateExecution.getBusinessKey())
-                .setVariable("oderId", orderId)
-                .correlateStartMessage();
-        log.info("Started Supply Chain process instance: {} ", startedProcessInstance.getId());
+        log.info("MaterialAllocatedEvent Triggered: {} ", orderId);
     }
 }
