@@ -1,7 +1,9 @@
 package com.konnectxd.workflow.application.service;
 
+import com.konnectxd.workflow.application.dto.HierarchicalItemDto;
 import com.konnectxd.workflow.application.dto.SimplifiedItemDto;
 import com.konnectxd.workflow.application.dto.response.AffectedEntityDto;
+import com.konnectxd.workflow.application.dto.response.HierarchicalEntityDto;
 import com.konnectxd.workflow.application.dto.response.ImpactAnalysisResponse;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -13,6 +15,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.stream.Collectors;
 
 /**
  * Service for evaluating all types of impacted items (spools, parts, isos) using DMN decision tables
@@ -189,5 +192,103 @@ public class ItemEvaluationService {
 //                .properties(properties)
                 .evaluationError(errorMessage)
                 .build();
+    }
+
+    /**
+     * Evaluates hierarchical entities and returns hierarchical items with impact points
+     * Maintains the tree structure (ISO → Spool → Part)
+     *
+     * @param hierarchicalEntities List of root hierarchical entities
+     * @return List of hierarchical items with impact points
+     */
+    public List<HierarchicalItemDto> evaluateHierarchicalItems(List<HierarchicalEntityDto> hierarchicalEntities) {
+        if (hierarchicalEntities == null || hierarchicalEntities.isEmpty()) {
+            log.warn("No hierarchical entities to evaluate");
+            return new ArrayList<>();
+        }
+
+        log.info("Evaluating {} root hierarchical entities", hierarchicalEntities.size());
+
+        List<HierarchicalItemDto> result = hierarchicalEntities.stream()
+                .map(this::evaluateHierarchicalEntity)
+                .collect(Collectors.toList());
+
+        log.info("Successfully evaluated {} hierarchical items with impact points", result.size());
+        return result;
+    }
+
+    /**
+     * Recursively evaluates a hierarchical entity and its children
+     *
+     * @param entity The hierarchical entity to evaluate
+     * @return Hierarchical item with impact point and evaluated children
+     */
+    private HierarchicalItemDto evaluateHierarchicalEntity(HierarchicalEntityDto entity) {
+        String id = entity.getActualId();
+        String type = entity.getActualType();
+        String status = entity.getStatus();
+
+        log.debug("Evaluating hierarchical entity: {} ({})", id, type);
+
+        // Evaluate this entity's impact point
+        String impactPoint = evaluateImpactPoint(type, status);
+
+        // Recursively evaluate children
+        List<HierarchicalItemDto> evaluatedChildren = null;
+        if (entity.getChildren() != null && !entity.getChildren().isEmpty()) {
+            evaluatedChildren = entity.getChildren().stream()
+                    .map(this::evaluateHierarchicalEntity)
+                    .collect(Collectors.toList());
+        }
+
+        return HierarchicalItemDto.builder()
+                .id(id)
+                .type(type)
+                .status(status)
+                .impactPoint(impactPoint)
+                .children(evaluatedChildren)
+                .build();
+    }
+
+    /**
+     * Evaluates impact point for a single entity using DMN decision table
+     *
+     * @param entityType Type of entity (ISO, SPOOL, Part)
+     * @param status Current status of the entity
+     * @return Impact point as string
+     */
+    private String evaluateImpactPoint(String entityType, String status) {
+        if (status == null) {
+            log.warn("Entity type {} has null status, assigning unknown impact point", entityType);
+            return "unknown";
+        }
+
+        try {
+            // Normalize entity type to lowercase for DMN
+            String normalizedType = entityType != null ? entityType.toLowerCase() : "unknown";
+
+            // Prepare decision input for DMN table
+            Map<String, Object> decisionInput = new HashMap<>();
+            decisionInput.put("itemType", normalizedType);
+            decisionInput.put("latestStatus", status);
+
+            // Evaluate using DMN decision table
+            DmnDecisionTableResult result = decisionService.evaluateDecisionTableByKey(
+                    "Decision_ItemEvaluationTable",
+                    decisionInput
+            );
+
+            // Get impact point from decision result
+            Object impactPointObj = result.getSingleEntry();
+            String impactPoint = impactPointObj != null ? impactPointObj.toString() : "unknown";
+
+            log.debug("Entity type {} with status {} assigned impact point: {}", normalizedType, status, impactPoint);
+            return impactPoint;
+
+        } catch (Exception e) {
+            log.error("Error evaluating impact point for type {} with status {}: {}",
+                    entityType, status, e.getMessage(), e);
+            return "unknown";
+        }
     }
 }
